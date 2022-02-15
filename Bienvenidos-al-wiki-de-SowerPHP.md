@@ -1,0 +1,5 @@
+SowerPHP es un framework, o ambiente de desarrollo, para PHP desarrollado en Chile. Este es el resultado de la evolución de diversos proyectos que dieron finalmente forma a este software.
+
+El framework entrega las herramientas básicas para el desarrollo. Además existen extensiones oficiales que entregan nuevas funcionalidades y cualquier usuario puede desarrollar sus propias extensiones.
+
+El objetivo principal del framework es entregar una estructura estándar y mínima que cualquier aplicación en PHP debería considerar utilizando los patrones y buenas prácticas que el equipo de SowerPHP considera.
