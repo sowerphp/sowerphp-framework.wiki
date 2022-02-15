@@ -1,0 +1,6 @@
+Ambientes: configuración del ambiente de desarrollo y producción.
+Directorios: estructura de directorio del framework.
+Doxygen: generación de la documentación del código fuente utilizando Doxygen.
+Modelo Vista Controlador
+Ciclo de ejecución de una página: desde la solicitud a la respuesta.
+Manejo de correo electrónico
