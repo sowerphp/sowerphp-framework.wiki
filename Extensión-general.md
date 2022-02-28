@@ -26,4 +26,4 @@ A continuación se listan las partes relevantes de la extensión.
 * Utility_Date: utilidad para trabajar con fechas.
 * Utility_File: utilidad para trabajar con archivos.
 * Utility_Image: utilidad para trabajar con imágenes.
-* Utility_Spreadsheet: provee métodos para leer y escribir tablas en diferentes formatos, por ejemplo CSV, ODS y XLS.
+* [Utility_Spreadsheet](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general:-Utility_Spreadsheet): provee métodos para leer y escribir tablas en diferentes formatos, por ejemplo CSV, ODS y XLS.
