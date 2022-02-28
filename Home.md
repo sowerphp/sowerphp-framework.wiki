@@ -1,1 +1,1 @@
-Welcome to the sowerphp wiki!
+Bienvenidos al wiki de SowerPHP
