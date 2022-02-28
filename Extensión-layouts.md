@@ -13,4 +13,4 @@ webroot/layouts/milayout/</pre>
 
 Si quieres enviar un diseño, ya sea tuyo o adaptado al framework de uno que tenga una licencia libre, por favor contáctanos.
 
-Para conocer como crear un layout, los directorios y archivos involucrados se recomienda revisar el tutorial de creación y uso de layouts.
+Para conocer como crear un layout, los directorios y archivos involucrados se recomienda revisar el [tutorial de creación y uso de layouts](https://github.com/SowerPHP/sowerphp/wiki/Layouts).
