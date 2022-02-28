@@ -1,7 +1,7 @@
 ## Autenticación y autorización
 
 <p>
-El siguiente tutorial explica como poner en funcionamiento un sistema simple de autenticación y autorización utilizando el componente <a href="/doku.php/extensions/app/controller_component_auth" class="wikilink1" title="extensions:app:controller_component_auth">Auth</a> de la extensión <a href="/doku.php/extensions/app" class="wikilink1" title="extensions:app">app</a> del framework.
+El siguiente tutorial explica como poner en funcionamiento un sistema simple de autenticación y autorización utilizando el componente <a href="/doku.php/extensions/app/controller_component_auth" class="wikilink1" title="extensions:app:controller_component_auth">Auth</a> de la extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app" class="wikilink1" title="extensions:app">app</a> del framework.
 </p>
 
 <p>
@@ -14,7 +14,7 @@ El siguiente tutorial explica como poner en funcionamiento un sistema simple de 
 <div class="level2">
 
 <p>
-La extensión <a href="/doku.php/extensions/app" class="wikilink1" title="extensions:app">app</a> provee un sistema de autenticación y autorización que hace uso de usuarios, roles y permisos. Los roles se definen a través de grupos a los que pueden pertenecer los usuarios y los permisos son asignados a los grupos. De esta forma un usuario podrá pertenecer a uno o más grupos y tener los permisos de todos ellos.
+La extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app" class="wikilink1" title="extensions:app">app</a> provee un sistema de autenticación y autorización que hace uso de usuarios, roles y permisos. Los roles se definen a través de grupos a los que pueden pertenecer los usuarios y los permisos son asignados a los grupos. De esta forma un usuario podrá pertenecer a uno o más grupos y tener los permisos de todos ellos.
 </p>
 
 <p>
@@ -82,12 +82,12 @@ Cargar esquema según base de datos:
 </ul>
 
 <p>
-Se utilizará la extensión <a href="/doku.php/extensions/app" class="wikilink1" title="extensions:app">app</a>, para esto se debe editar el archivo <code>webroot/index.php</code> dejando la variable <code>$_EXTENSIONS</code> como sigue:
+Se utilizará la extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app" class="wikilink1" title="extensions:app">app</a>, para esto se debe editar el archivo <code>webroot/index.php</code> dejando la variable <code>$_EXTENSIONS</code> como sigue:
 </p>
 <pre class="code php"><span class="re0">$_EXTENSIONS</span> <span class="sy0">=</span> <span class="br0">&#91;</span><span class="st_h">'sowerphp/app'</span><span class="sy0">,</span> <span class="st_h">'sowerphp/general'</span><span class="br0">&#93;</span><span class="sy0">;</span></pre>
 
 <p>
-Listo!!, si, así de fácil, la extensión <a href="/doku.php/extensions/app" class="wikilink1" title="extensions:app">app</a> carga por defecto el componente <a href="/doku.php/extensions/app/controller_component_auth" class="wikilink1" title="extensions:app:controller_component_auth">Auth</a> y ya trae incluídos los Controladores, Modelos y Vistas
+Listo!!, si, así de fácil, la extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app" class="wikilink1" title="extensions:app">app</a> carga por defecto el componente <a href="/doku.php/extensions/app/controller_component_auth" class="wikilink1" title="extensions:app:controller_component_auth">Auth</a> y ya trae incluídos los Controladores, Modelos y Vistas
 necesarias para tener el sistema funcionando.
 </p>
 
