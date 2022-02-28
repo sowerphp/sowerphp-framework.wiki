@@ -22,6 +22,6 @@ PROJECT_BRIEF          = &quot;&quot;</pre>
 
 Para generar la documentación, dentro del directorio *website*, ejecutar:
 
-`$ doxygen Doxyfile`
+<pre class="code">$ doxygen Doxyfile</pre>
 
 Luego la documentación puede ser accedida mediante un navegador web en la dirección [http://example.com/website/doc](http://example.com/website/doc).
