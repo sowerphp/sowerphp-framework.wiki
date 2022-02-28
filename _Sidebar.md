@@ -12,7 +12,7 @@
 
 * [Preguntas y respuestas frecuentes](https://github.com/SowerPHP/sowerphp/wiki/Preguntas-y-respuestas-frecuentes)
 
-***Intalación***
+***Instalación***
 
-* [Intalación](https://github.com/SowerPHP/sowerphp/wiki#instalaci%C3%B3n)
+* [Instalación](https://github.com/SowerPHP/sowerphp/wiki#instalaci%C3%B3n)
 
