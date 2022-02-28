@@ -3,7 +3,7 @@
 El framework dispone de una configuración especial si se encuentra en ambiente de desarrollo, por ejemplo:
 
 * No envía correos electrónicos en caso de excepciones de la base de datos.
-* Carga automáticamente el módulo Dev de la extensión app.
+* Carga automáticamente el módulo Dev de la extensión [app](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app).
 
 El uso de ambiente de desarrollo está disponible tanto en la aplicación web como en los comandos que se ejecuten de PHP en la terminal.
 
