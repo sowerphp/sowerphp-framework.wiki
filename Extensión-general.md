@@ -12,7 +12,7 @@ A continuación se listan las partes relevantes de la extensión.
 ## Helpers para renderizar respuestas
 
 * View_Helper_Chart: para la generación de gráficos utilizando libchart.
-* View_Helper_Form: para la generación de formularios HTML.
+* [View_Helper_Form](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general:-View_Helper_Form): para la generación de formularios HTML.
 * View_Helper_FTP: para la renderizado de directorios de un FTP.
 * View_Helper_Gallery: para la generación de una galería de imágenes.
 * View_Helper_HTML: para la generación de diferentes códigos HTML (como enlaces automáticos a los archivos de un directorio).
