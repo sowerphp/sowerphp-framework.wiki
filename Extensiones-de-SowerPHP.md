@@ -5,7 +5,7 @@ Las extensiones son parte de las capas que se pueden colocar sobre SowerPHP, est
 El objetivo de las extensiones es poder agrupar diferentes funcionalidades y/o módulos bajo un mismo nombre. Actualmente existen 5 extensiones oficiales, estas son:
 
 * [Exensión general](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general)
-* Extensión app
+* [Exensión app](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app)
 * Extensión empresa
 * Extensión aulavirtual
 * Extensión layouts
