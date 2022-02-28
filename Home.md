@@ -23,8 +23,8 @@ Para instalar se recomienda usar [SowerPKG](https://github.com/SowerPHP/sowerpkg
 
 Instalación con extensión  y general todo en un único directorio:
 
-* `$ wget -c https://github.com/SowerPHP/sowerpkg/raw/master/sowerpkg.sh`
-* `$ chmod +x sowerpkg.sh`
-* `$ ./sowerpkg.sh -e "app general" -d /var/www/html/webapp -W`
+<pre class="code">$ wget -c https://github.com/SowerPHP/sowerpkg/raw/master/sowerpkg.sh
+$ chmod +x sowerpkg.sh
+$ ./sowerpkg.sh -e &quot;app general&quot; -d /var/www/html/webapp -W</pre>
 
 Cambiar `/var/www/html/webapp` por el directorio donde se desea instalar el framework con el proyecto de la aplicación web.
