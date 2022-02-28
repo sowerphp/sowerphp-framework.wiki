@@ -1,4 +1,4 @@
-# Estructura de directorios y archivos del framework
+## Estructura de directorios y archivos del framework
 
 SowerPHP esta compuesto por defecto de tres directorios principales:
 
@@ -24,7 +24,7 @@ Dentro de los directorios `lib/sowerphp/core`, `project/website`, `extensions/ve
 
 Notar que aquí no se han listado todos los directorios y/o archivos, sólo aquellos que es más probable que un programador quisiera modificar o utilizar.
 
-# Traducción de nombres de clases a archivos en el sistema de archivos
+## Traducción de nombres de clases a archivos en el sistema de archivos
 
 Ejemplo de traducción de clases:
 
