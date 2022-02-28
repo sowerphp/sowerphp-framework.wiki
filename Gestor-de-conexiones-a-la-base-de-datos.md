@@ -28,15 +28,16 @@ Eliminar un elemento de una tabla:
 
 Seleccionar todos los datos de todos los registros de una tabla:
 
-`$this->db->getTable('SELECT * FROM tabla');`
+<pre class="code php"><span class="re0">$this</span><span class="sy0">-&gt;</span><span class="me1">db</span><span class="sy0">-&gt;</span><span class="me1">getTable</span><span class="br0">&#40;</span><span class="st_h">'SELECT * FROM tabla'</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 Seleccionar la última fila insertada (ID más alto):
 
-`$this->db->getRow('SELECT * FROM tabla ORDER BY id DESC LIMIT 1');`
+<pre class="code php"><span class="re0">$this</span><span class="sy0">-&gt;</span><span class="me1">db</span><span class="sy0">-&gt;</span><span class="me1">getRow</span><span class="br0">&#40;</span><span class="st_h">'SELECT * FROM tabla ORDER BY id DESC LIMIT 1'</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 Obtener todos los IDs de la tabla:
 
-`$this->db->getCol('SELECT id FROM tabla');`
+<pre class="code php"><span class="re0">$this</span><span class="sy0">-&gt;</span><span class="me1">db</span><span class="sy0">-&gt;</span><span class="me1">getCol</span><span class="br0">&#40;</span><span class="st_h">'SELECT id FROM tabla'</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
+
 
 Obtener el nombre del registro con cierto ID:
 
