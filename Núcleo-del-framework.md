@@ -7,7 +7,7 @@
 
 # Modelo
 
-* Gestor de conexiones a la base de datos
+* [Gestor de conexiones a la base de datos](https://github.com/SowerPHP/sowerphp/wiki/Gestor-de-conexiones-a-la-base-de-datos)
 * Uso básico
 * ORM
 * Múltiples esquemas en PostgreSQL
