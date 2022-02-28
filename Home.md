@@ -6,6 +6,11 @@ El framework entrega las herramientas básicas para el desarrollo. Además exist
 
 El objetivo principal del framework es entregar una estructura estándar y mínima que cualquier aplicación en PHP debería considerar utilizando los patrones y buenas prácticas que el equipo de SowerPHP considera.
 
+
+***
+
+
+
 * [Código fuente](https://github.com/SowerPHP)
 * [Lista de correos](https://groups.google.com/g/sowerphp) [[src]](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/)
 * [Charla Flisol 2014](http://archivos.sowerphp.org/charlas/SowerPHP_Flisol_2014.pdf)
