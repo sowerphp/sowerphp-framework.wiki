@@ -2,7 +2,7 @@
 <div class="level2">
 
 
-## Ejemplo básico:
+### Ejemplo básico:
 
 <pre class="code php"><span class="re0">$f</span> <span class="sy0">=</span> <span class="kw2">new</span> \sowerphp\general\View_Helper_Form<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span>
 <span class="kw1">echo</span> <span class="re0">$f</span><span class="sy0">-&gt;</span><span class="me1">begin</span><span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span>
@@ -10,7 +10,7 @@
 <span class="kw1">echo</span> <span class="re0">$f</span><span class="sy0">-&gt;</span><a href="http://www.php.net/end"><span class="kw3">end</span></a><span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 
-## Validando campos del formulario:
+### Validando campos del formulario:
 
 <pre class="code php"><span class="re0">$f</span> <span class="sy0">=</span> <span class="kw2">new</span> \sowerphp\general\View_Helper_Form<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span>
 <span class="kw1">echo</span> <span class="re0">$f</span><span class="sy0">-&gt;</span><span class="me1">begin</span><span class="br0">&#40;</span><span class="br0">&#91;</span><span class="st_h">'onsubmit'</span><span class="sy0">=&gt;</span><span class="st_h">'Form.check()'</span><span class="br0">&#93;</span><span class="br0">&#41;</span><span class="sy0">;</span>
@@ -18,7 +18,7 @@
 <span class="kw1">echo</span> <span class="re0">$f</span><span class="sy0">-&gt;</span><a href="http://www.php.net/end"><span class="kw3">end</span></a><span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 
-## Formulario de ingreso para un usuario:
+### Formulario de ingreso para un usuario:
 
 <pre class="code php"><span class="re0">$f</span> <span class="sy0">=</span> <span class="kw2">new</span> \sowerphp\general\View_Helper_Form<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span>
 <span class="kw1">echo</span> <span class="re0">$f</span><span class="sy0">-&gt;</span><span class="me1">begin</span><span class="br0">&#40;</span><span class="br0">&#91;</span><span class="st_h">'focus'</span><span class="sy0">=&gt;</span><span class="st_h">'usuario'</span><span class="sy0">,</span> <span class="st_h">'onsubmit'</span><span class="sy0">=&gt;</span><span class="st_h">'Form.check()'</span><span class="br0">&#93;</span><span class="br0">&#41;</span><span class="sy0">;</span>
