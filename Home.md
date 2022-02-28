@@ -13,7 +13,7 @@ El objetivo principal del framework es entregar una estructura estándar y míni
 
 
 * [Código fuente](https://github.com/SowerPHP)
-* [Lista de correos](https://groups.google.com/g/sowerphp) [[src]](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/)
+* [Lista de correos](https://groups.google.com/g/sowerphp) > [[src]](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/)
 * [Charla Flisol 2014](http://archivos.sowerphp.org/charlas/SowerPHP_Flisol_2014.pdf)
 * [Demo de aplicación con SowerPHP](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/)
 
