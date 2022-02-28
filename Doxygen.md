@@ -24,4 +24,4 @@ Para generar la documentación, dentro del directorio *website*, ejecutar:
 
 `$ doxygen Doxyfile`
 
-Luego la documentación puede ser accedida mediante un navegador web en la dirección [http://example.com/website/doc (http://example.com/website/doc)
+Luego la documentación puede ser accedida mediante un navegador web en la dirección [http://example.com/website/doc](http://example.com/website/doc).
