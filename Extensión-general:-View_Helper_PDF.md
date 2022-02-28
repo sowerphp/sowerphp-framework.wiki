@@ -1,7 +1,7 @@
 <h2 class="sectionedit2" id="ejemplos_de_uso">Ejemplos de uso</h2>
 <div class="level2">
 
-Ejemplo básico:
+### Ejemplo básico:
 
 <pre class="code php"><span class="kw2">&lt;?php</span>
 <span class="re0">$pdf</span> <span class="sy0">=</span> <span class="kw2">new</span> \sowerphp\general\View_Helper_PDF<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span>
