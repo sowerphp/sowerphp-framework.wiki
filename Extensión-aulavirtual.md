@@ -2,7 +2,7 @@ Esta extensión provee funcionalidades para crear un “Aula Virtual” muy bás
 
 ## MVC (modelo, vista y controlador)
 
-* Controller_Cursos: controlador que permite mostrar los datos de un curso. El método mostrar (que se encargará de llamar a otros) permite mostrar contenido automágicamente.
+* [Controller_Cursos](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-aulavirtual:-Controller_Cursos): controlador que permite mostrar los datos de un curso. El método mostrar (que se encargará de llamar a otros) permite mostrar contenido automágicamente.
 
 ## Páginas
 
