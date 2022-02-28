@@ -1,5 +1,3 @@
-## Modelo Vista Controlador
-
 SowerPHP utiliza [Modelo Vista Controlador](https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador) como patrón de arquitectura de software.
 
 * **Modelo**: encargado de comunicación con los datos (consultas SQL por ejemplo).
