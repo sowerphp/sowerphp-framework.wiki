@@ -8,7 +8,7 @@ El objetivo de las extensiones es poder agrupar diferentes funcionalidades y/o m
 * [Exensión app](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app)
 * [Exensión empresa](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-empresa)
 * [Exensión aulavirtual](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-aulavirtual)
-* Extensión layouts
+* [Exensión layouts](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-layouts)
 
 De estas extensiones, por lo general se usarán general y app, donde esta última depende de la primera. Esto ya que estas dos extensiones proveen las funcionalidades necesarias para poder construir una aplicación web. Esto no significa que no se pueda construir una aplicación web usando sólo la primera capa del framework, sin embargo el trabajo que el desarrollador ahorrará al utilizar estas dos extensiones es considerable.
 
