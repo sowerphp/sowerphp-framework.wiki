@@ -4,15 +4,15 @@ Supongamos que se requiere utilizar una misma base de datos para diferentes tare
 
 Crear un nuevo esquema:
 
-`CREATE SCHEMA miesquema;`
+<pre class="code sql"><span class="kw1">CREATE</span> SCHEMA miesquema;</pre>
 
 Para crear/utilizar un esquema se antepone el nombre del esquema al objeto separando con un punto:
 
-`miesquema.objeto`
+<pre class="code">miesquema.objeto</pre>
 
 Por ejemplo, para crear una tabla se realizará con:
 
-`CREATE TABLE miesquema.mitabla (...);`
+<pre class="code sql"><span class="kw1">CREATE</span> <span class="kw1">TABLE</span> miesquema<span class="sy0">.</span>mitabla <span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>;</pre>
 
 Luego para poder utilizar el esquema se debe especificar en la configuración de la base de datos la opción `sche`:
 
@@ -26,7 +26,7 @@ Luego para poder utilizar el esquema se debe especificar en la configuración de
 
 Si estamos trabajando en psql y queremos fijar un esquema para nuestros objetos utilizamos:
 
-SET search_path TO miesquema;
+<pre class="code sql"><span class="kw1">SET</span> search_path <span class="kw1">TO</span> miesquema;</pre>
 
 Lo anterior dejará inaccesible `public` a menos que se haga de forma explícita, otra forma sería especificar los dos, donde los de la izquierda tienen preferencia en la búsqueda sobre los de la derecha:
 
