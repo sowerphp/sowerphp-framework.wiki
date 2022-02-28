@@ -2,7 +2,7 @@ Para el trabajo con una base de datos se recomienda mapear las tablas de la base
 
 Los modelos que trabajan con base de datos tendrán a su disposición el atributo `db`, este representa el objeto con la conexión a la base de datos. De esta forma si queremos hacer una consulta directa a la base de datos podemos hacerla así:
 
-`$this->db->query('DELETE FROM usuario');`
+<pre class="code php"><span class="re0">$this</span><span class="sy0">-&gt;</span><span class="me1">db</span><span class="sy0">-&gt;</span><span class="me1">query</span><span class="br0">&#40;</span><span class="st_h">'DELETE FROM usuario'</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 Lo anterior es sólo un ejemplo de los métodos disponibles, [existen más](https://github.com/SowerPHP/sowerphp/wiki/Uso-B%C3%A1sico).
 
@@ -14,7 +14,7 @@ Para el trabajo con los datos de la base de datos se dispondrán dos clases que 
 
 * `Model_Usuario`: permitirá trabajar con una fila de la tabla, representará un registro.
 
-`$Usuario = new Model_Usuario();`
+<pre class="code php"><span class="re0">$Usuario</span> <span class="sy0">=</span> <span class="kw2">new</span> Model_Usuario<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 Se define en archivo `Model/Usuario.php` y contiene:
 
@@ -24,7 +24,7 @@ Se define en archivo `Model/Usuario.php` y contiene:
 
 * `Model_Usuarios`: permitirá trabajar con varias filas de la tabla, representará varios registros.
 
-`$Usuarios = new Model_Usuarios();`
+<pre class="code php"><span class="re0">$Usuarios</span> <span class="sy0">=</span> <span class="kw2">new</span> Model_Usuarios<span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 Se define en archivo `Model/Usuarios.php` y contiene:
 
