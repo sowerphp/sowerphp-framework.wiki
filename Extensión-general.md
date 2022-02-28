@@ -16,7 +16,7 @@ A continuación se listan las partes relevantes de la extensión.
 * View_Helper_FTP: para la renderizado de directorios de un FTP.
 * View_Helper_Gallery: para la generación de una galería de imágenes.
 * View_Helper_HTML: para la generación de diferentes códigos HTML (como enlaces automáticos a los archivos de un directorio).
-* View_Helper_PDF: para la generación de archivos PDF extendiendo TCPDF.
+* [View_Helper_PDF](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general:-View_Helper_PDF): para la generación de archivos PDF extendiendo TCPDF.
 * View_Helper_Spreadsheet: para la generación de planillas de cálculo extendiendo PHPExcel.
 * [View_Helper_Table](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general:-View_Helper_Table) para la generación de tablas HTML (y guardado en caché para exportación).
 
