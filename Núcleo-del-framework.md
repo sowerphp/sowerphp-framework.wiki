@@ -17,11 +17,4 @@
 * Layouts
 * Formato
 
-### Ambientes:
-**Ambiente de desarrollo y producción**
-
-El framework dispone de una configuración especial si se encuentra en ambiente de desarrollo, por ejemplo:
-
-No envía correos electrónicos en caso de excepciones de la base de datos.
-Carga automáticamente el módulo Dev de la extensión app.
 
