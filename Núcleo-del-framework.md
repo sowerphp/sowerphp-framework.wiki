@@ -5,14 +5,14 @@
 * Ciclo de ejecución de una página: desde la solicitud a la respuesta.
 * Manejo de correo electrónico
 
-# Modelo
+## # Modelo
 
 * Gestor de conexiones a la base de datos
 * Uso básico
 * ORM
 * Múltiples esquemas en PostgreSQL
 
-# Vista
+## # Vista
 
 * Layouts
 * Formato
