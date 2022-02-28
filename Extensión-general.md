@@ -7,7 +7,7 @@ A continuación se listan las partes relevantes de la extensión.
 * Controller_Exportar: permite realizar el exportado automágico de dos tipos de orígenes de datos:
 > * Permite exportar tablas a ods, xls, csv, pdf, xml y json
 > * Permite crear imágenes de códigos de barra, QR y PDF417.
-* Controller_Module: permite desplegar los enlaces (iconos) del módulo que se está consultando o bien su página View/index.php en caso de que exista.
+* [Controller_Module](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general:-Controller_Module): permite desplegar los enlaces (iconos) del módulo que se está consultando o bien su página View/index.php en caso de que exista.
 
 ## Helpers para renderizar respuestas
 
