@@ -13,3 +13,15 @@ REFERENCES_RELATION    = YES
 GENERATE_LATEX         = NO
 HAVE_DOT               = YES
 CALL_GRAPH             = YES</pre>
+
+Se recomienda asignar los valores a:
+
+<pre class="code">PROJECT_NAME           = &quot;&quot;
+PROJECT_NUMBER         = &quot;&quot;
+PROJECT_BRIEF          = &quot;&quot;</pre>
+
+Para generar la documentación, dentro del directorio *website*, ejecutar:
+
+`$ doxygen Doxyfile`
+
+Luego la documentación puede ser accedida mediante un navegador web en la dirección [http://example.com/website/doc (http://example.com/website/doc)
