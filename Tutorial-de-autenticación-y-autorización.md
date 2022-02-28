@@ -18,7 +18,7 @@ La extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-
 </p>
 
 <p>
-Existen 4 tablas, con sus 4 mantenedores, disponibles en el módulo <a href="" class="wikilink2" title="extensions:app:module_sistema.usuarios" rel="nofollow">Module_Sistema.Usuarios</a>:
+Existen 4 tablas, con sus 4 mantenedores, disponibles en el módulo Module_Sistema.Usuarios:
 </p>
 <ul>
 <li class="level1"><div class="li"> <code>usuario</code>: tabla de usuarios del sistema</div>
