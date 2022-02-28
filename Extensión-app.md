@@ -14,8 +14,8 @@ A continuación se listan las partes relevantes de la extensión.
 ## Componentes
 
 * Controller_Component_Api: se encarga de ejecutar las acciones de la API de la aplicación.
-* Controller_Component_Auth: realiza autenticación y autorización en la aplicación.
-* Controller_Component_Log: permite registrar eventos que suceden en la aplicación.
+* [Controller_Component_Auth](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app:-Controller_Component_Auth): realiza autenticación y autorización en la aplicación.
+* [Controller_Componet_Log](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app:-Controller_Component_Log): permite registrar eventos que suceden en la aplicación.
 * Controller_Component_Notify: permite enviar notificaciones a los usuarios.
 
 ## Módulos
