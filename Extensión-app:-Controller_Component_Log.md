@@ -39,7 +39,7 @@ El sistema utiliza diferentes métodos para realizar los reportes de Logs. Actua
 </li>
 <li class="level1"><div class="li"> <code>email</code>: enviará el log por email a los usuarios de los grupos configurados como receptores de logs.</div>
 </li>
-<li class="level1"><div class="li"> <code>db</code>: escribirá el log en la base de datos, se debe habilitar el módulo `Module_Sistema.Logs`.
+<li class="level1"><div class="li"> <code>db</code>: escribirá el log en la base de datos, se debe habilitar el módulo <code>Module_Sistema.Logs</code>.
 </li>
 <li class="level1"><div class="li"> <code>file</code>: escribirá el log en <code>TMP/log_FACILITY_SEVERITY_Ymd.log</code>.</div>
 </li>
