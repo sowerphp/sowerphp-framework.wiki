@@ -1,4 +1,4 @@
-La extensión <a href="/doku.php/extensions/app" class="wikilink1" title="extensions:app">app</a> por defecto cargará el componente <code>Auth</code> por lo cual los controladores estarán obligados a revisar si el usuario que accede dispone de permisos para acceder a los recursos (o sea se ha autenticado y dispone de permisos).
+La extensión <a href="https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app" class="wikilink1" title="extensions:app">app</a> por defecto cargará el componente <code>Auth</code> por lo cual los controladores estarán obligados a revisar si el usuario que accede dispone de permisos para acceder a los recursos (o sea se ha autenticado y dispone de permisos).
 </p>
 
 <p>
