@@ -3,3 +3,8 @@ SowerPHP es un framework, o ambiente de desarrollo, para PHP desarrollado en Chi
 El framework entrega las herramientas básicas para el desarrollo. Además existen extensiones oficiales que entregan nuevas funcionalidades y cualquier usuario puede desarrollar sus propias extensiones.
 
 El objetivo principal del framework es entregar una estructura estándar y mínima que cualquier aplicación en PHP debería considerar utilizando los patrones y buenas prácticas que el equipo de SowerPHP considera.
+
+* [Código fuente](https://github.com/SowerPHP)
+* [Lista de correos](https://groups.google.com/g/sowerphp)
+* [Charla Flisol 2014](http://archivos.sowerphp.org/charlas/SowerPHP_Flisol_2014.pdf)
+* [Demo de aplicación con SowerPHP](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/_edit)
