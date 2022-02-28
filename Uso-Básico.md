@@ -111,7 +111,7 @@ Ejemplo de uso de la base de datos con este esquema:
 \sowerphp\core\Model_Datasource_Database<span class="sy0">::</span><span class="me2">close</span><span class="br0">&#40;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 </dd></dl>
 
-Para más información revisar la documentación de la clase `**Manager**`.
+Para más información revisar la documentación de la clase [Manager](https://github.com/SowerPHP/sowerphp/wiki/Clase-Manager).
 
 
 
