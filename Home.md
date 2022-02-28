@@ -18,10 +18,11 @@ El objetivo principal del framework es entregar una estructura estándar y míni
 * [Demo de aplicación con SowerPHP](https://github.com/SowerPHP/sowerphp/wiki/Bienvenidos-al-wiki-de-SowerPHP/)
 
 # Instalación
+
 Primero revisa que tu servidor cumpla con los requerimientos y configuración necesaria, encuentras esta información en la [documentación completa de instalación del framework.](https://github.com/SowerPHP/sowerphp/blob/master/INSTALL.md)
 Para instalar se recomienda usar [SowerPKG](https://github.com/SowerPHP/sowerpkg), que corresponde a una herramienta que permite realizar la instalación y actualización del framework SowerPHP y sus extensiones oficiales.
 
-Instalación con extensión  y general todo en un único directorio:
+Instalación con extensión [app](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app) y general todo en un único directorio:
 
 <pre class="code">$ wget -c https://github.com/SowerPHP/sowerpkg/raw/master/sowerpkg.sh
 $ chmod +x sowerpkg.sh
