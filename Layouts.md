@@ -37,8 +37,6 @@ Una vez lo copiamos debemos editar el archivo `Config/core.php`:
 
 Luego solo nos queda editar el layout copiado para poder adaptarlo a nuestras necesidades.
 
-### Variables disponibles en el layout:
-
 <h3 class="sectionedit5" id="variables_disponibles_en_el_layout">Variables disponibles en el layout</h3>
 <div class="level3">
 <ul>
