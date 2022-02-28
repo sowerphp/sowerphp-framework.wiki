@@ -1,4 +1,4 @@
-* [Ambientes](https://github.com/SowerPHP/sowerphp/wiki/Ambietes): configuración del ambiente de desarrollo y producción.
+* [Ambientes](https://github.com/SowerPHP/sowerphp/wiki/Ambientes): configuración del ambiente de desarrollo y producción.
 * [Directorios](https://github.com/SowerPHP/sowerphp/wiki/Directorios): estructura de directorio del framework.
 * Doxygen: generación de la documentación del código fuente utilizando Doxygen.
 * Modelo Vista Controlador
