@@ -6,7 +6,7 @@ El objetivo de las extensiones es poder agrupar diferentes funcionalidades y/o m
 
 * [Exensión general](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-general)
 * [Exensión app](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-app)
-* Extensión empresa
+* [Exensión empresa](https://github.com/SowerPHP/sowerphp/wiki/Extensi%C3%B3n-empresa)
 * Extensión aulavirtual
 * Extensión layouts
 
