@@ -1,6 +1,6 @@
 
 <p>
-La clase abstracta <code>Model_Datasource_Database_Manager<code> es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
+La clase abstracta <code>Model_Datasource_Database_Manager</code> es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
 </p>
 
 <p>
