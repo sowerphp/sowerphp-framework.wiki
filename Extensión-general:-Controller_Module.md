@@ -9,7 +9,7 @@ Los menús de los módulos son definidos dentro del archivo de configuración de
 <span class="br0">&#93;</span><span class="br0">&#41;</span><span class="sy0">;</span></pre>
 
 <p>
-Para la imagen del icono se puede utilizar una imagen verdadera usando el índice <code>imag</code> del arreglo del icono o bien se puede usar, por ejemplo, un <a href="https://fortawesome.github.io/Font-Awesome/icons" class="urlextern" title="http://fortawesome.github.io/Font-Awesome/icons" rel="nofollow">icono de Font-Awesome</a>, en cuyo caso en vez de usar el índice <code>imag</code> se deberá usar el índice <code>icon</code>, o sea:
+Para la imagen del icono se puede utilizar una imagen verdadera usando el índice <code>imag</code> del arreglo del icono o bien se puede usar, por ejemplo, un <a href="https://fontawesome.com/icons" class="urlextern" title="http://fortawesome.github.io/Font-Awesome/icons" rel="nofollow">icono de Font-Awesome</a>, en cuyo caso en vez de usar el índice <code>imag</code> se deberá usar el índice <code>icon</code>, o sea:
 </p>
 <pre class="code php">\sowerphp\core\Configure<span class="sy0">::</span><span class="me2">write</span><span class="br0">&#40;</span><span class="st_h">'nav.module'</span><span class="sy0">,</span> <span class="br0">&#91;</span>
     <span class="st_h">'/enlacen_dentro_del_modulo'</span> <span class="sy0">=&gt;</span> <span class="br0">&#91;</span>
