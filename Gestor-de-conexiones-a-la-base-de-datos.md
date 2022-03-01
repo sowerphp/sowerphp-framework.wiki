@@ -1,6 +1,6 @@
 # Clase Manager
 
-La clase abstracta [Model_Datasource_Database_Manager](http://doc.sowerphp.org/classsowerphp_1_1core_1_1Model__Datasource__Database__Manager.html) es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
+La clase abstracta Model_Datasource_Database_Manager es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
 
 
 Se puede observar que la clase `Manager` extiende las funcionalidades de `PDO` (clase de nativa de PHP para manejar bases de datos). A su vez, la clase `Manager` es extendida por los diferentes drivers de las bases de datos. La idea de estos drivers es poder ofrecer métodos específicos para cada base de datos. Por ejemplo proveen los métodos para obtener el listado de tablas de la base de datos.
