@@ -1,6 +1,6 @@
 
 <p>
-La clase abstracta <a href="http://doc.sowerphp.org/classsowerphp_1_1core_1_1Model__Datasource__Database__Manager.html" class="urlextern" title="http://doc.sowerphp.org/classsowerphp_1_1core_1_1Model__Datasource__Database__Manager.html" rel="nofollow">Model_Datasource_Database_Manager</a> es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
+La clase abstracta `Model_Datasource_Database_Manager` es una de las clases más importantes en el framework, ya que de esta heredan los drivers de las diferentes bases de datos. En el siguiente diagrama se ve la herencia:
 </p>
 
 <p>
